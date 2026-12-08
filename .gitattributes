@@ -1,0 +1,2 @@
+# skill 文件是给 agent 读的:任何系统上检出都用 LF,免得 frontmatter 和模板里混进回车
+* text=auto eol=lf
