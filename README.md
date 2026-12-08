@@ -117,7 +117,7 @@ skills/context-builder/
     loop.md              入账、一致性校验、自验证、四个指标、回归本质
     hosts.md             在各家 AI 助手里怎么问、怎么收材料
     sources.md           每个方法的出处
-    templates/           form / register / map / metrics 四份空白模板
+  templates/             form / register / map / metrics 四份空白模板
 examples/                两个完整跑过的样例:场景、四条来往消息、建起来的 context/、独立评审
 docs/smoke-test.md       冒烟测试怎么做的、每一遍的结果、因此改了什么
 ```
