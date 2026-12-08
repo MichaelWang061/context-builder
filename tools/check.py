@@ -152,7 +152,7 @@ def check_links():
             if target.startswith("context/"):
                 continue  # 项目里的运行时文件,不在仓库里
             if "/" in target:
-                candidates = [ROOT / target, SKILL / target, SKILL.parent / target]
+                candidates = [f.parent / target, ROOT / target, SKILL / target, SKILL.parent / target]
             else:
                 candidates = [f.parent / target, SKILL / target, REFS / target,
                               SKILL / "templates" / target, ROOT / "tools" / target]
