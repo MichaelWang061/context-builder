@@ -37,6 +37,10 @@
 | Kepner & Tregoe,The New Rational Manager 前两章(书摘) | 见 D2 原子的出处栏 | D2-17 |
 | ICF Core Competencies(© International Coaching Federation) | https://coachingfederation.org/competencies | D5-22, D5-25 |
 
+## 要你提供的
+
+哪些要买、先买哪些、怎么命名,见 [需要你提供的清单.md](需要你提供的清单.md)(由 `tools/build_reading_list.py` 从 [来源清单.tsv](来源清单.tsv) 生成)。买好的放进 `本地/`。
+
 ## 怎么用原文
 
 1. **要给某条原子补页码或核对原话时才打开。** 从 `../书目与阅读指引.md` 找到条目,再找到文件。
