@@ -1,0 +1,333 @@
+# 来源清单(人工整理)。由 tools/build_reading_list.py 读入,生成《需要你提供的清单.md》。
+# 每行一个来源;行号(如 D1|01)对应知识原子文件里出处栏第一次出现的顺序,和《书目与阅读指引.md》里各领域的行一致。
+# 只登记手册引用过的来源(要紧程度 A、B);没被引用的由脚本自动归到「暂时用不上」。
+#
+# 写法:
+#   行号|买|类型|作者|书名或论文题|年份|版次或出处|备注|文件名(可省,省了就按规则自动生成)
+#   行号|可能免费|类型|作者|书名或论文题|年份|版次或出处|哪里可能有|
+#   行号|免费            公开免费,或仓库里已经有了
+#   行号|仓库里有
+#   行号|同上|另一行号     同一本书在原子表里出现了几次,只列一次
+# 类型:书 / 论文 / 标准
+# 字段里不要出现竖线。
+#
+# D1 需求工程与业务分析
+D1|01|买|书|Gause & Weinberg|Exploring Requirements: Quality Before Design|1989||有中译本《探索需求》
+D1|02|买|书|Gause & Weinberg|Are Your Lights On?|1982||
+D1|03|买|书|Robertson & Robertson|Mastering the Requirements Process|2012|第 3 版||
+D1|05|买|书|Jackson|Problem Frames|2001||ISBN 0-201-59627-X
+D1|06|买|书|van Lamsweerde|Requirements Engineering: From System Goals to UML Models to Software Specifications|2009|||2009-van-lamsweerde-requirements-engineering
+D1|07|可能免费|论文|Yu|Modelling Strategic Relationships for Process Reengineering|1995|多伦多大学博士论文|学位论文通常在学校的论文库里免费
+D1|10|买|书|Wiegers & Beatty|Software Requirements|2013|第 3 版|有中译本
+D1|11|买|标准|ISO, IEC, IEEE|ISO/IEC/IEEE 29148 Requirements Engineering|2018|第 2 版|IEEE Xplore 上可能免费,先点开链接看|2018-iso-iec-ieee-29148
+D1|13|免费
+D1|14|买|书|Gilb|Competitive Engineering|2005||作者网站 gilb.com 有不少免费文章
+D1|16|买|论文|Basili & Weiss|A Methodology for Collecting Valid Software Engineering Data|1984|IEEE TSE 10(6)|马里兰大学可能有免费的技术报告
+D1|21|买|书|Bass, Clements & Kazman|Software Architecture in Practice|2021|第 4 版|有中译本
+D1|22|买|论文|Kano 等|Attractive Quality and Must-Be Quality|1984|Journal of the Japanese Society for Quality Control 14(2)|日文原文;中英圈流传的多是转述|
+D1|25|免费
+D1|29|买|书|Myers, Sandler & Badgett|The Art of Software Testing|2011|第 3 版,初版 1979||2011-myers-the-art-of-software-testing
+D1|26|免费
+D1|27|免费
+D1|31|可能免费|论文|Zave & Jackson|Four Dark Corners of Requirements Engineering|1997|ACM TOSEM 6(1)|作者主页 pamelazave.com
+D1|32|可能免费|论文|Nuseibeh & Easterbrook|Requirements Engineering: A Roadmap|2000||作者主页
+D1|34|买|标准|INCOSE|Guide to Writing Requirements|2023|v4|INCOSE 官网有免费的几页摘要|2023-incose-guide-to-writing-requirements
+D1|35|买|书|Checkland|Systems Thinking, Systems Practice|1981||1999 年平装版带 30 年回顾
+D1|36|买|书|Evans|Domain-Driven Design|2003||有中译本;同作者的 DDD Reference 免费,不用买
+D1|37|仓库里有
+D1|38|仓库里有
+D1|39|买|书|Fitzpatrick|The Mom Test|2013||作者自出版,官网买电子版
+#
+# D2 问题定义与拆解
+D2|01|买|论文|Rittel & Webber|Dilemmas in a General Theory of Planning|1973|Policy Sciences 4(2)||
+D2|03|买|书|Checkland & Scholes|Soft Systems Methodology in Action|1990|||
+D2|04|同上|D2|03
+D2|05|买|书|Eden & Ackermann|Making Strategy: The Journey of Strategic Management|1998|||
+D2|11|买|书|Minto|The Pyramid Principle|1987||有中译本
+D2|12|买|书|Conn & McLean|Bulletproof Problem Solving|2018||麦肯锡出的
+D2|13|买|书|Kepner & Tregoe|The New Rational Manager|1981||核对只用到第 1、2 章
+D2|15|买|书|Rumelt|Good Strategy Bad Strategy|2011||有中译本《好战略,坏战略》
+D2|17|买|书|Goldratt|It's Not Luck|1994||核对只用到「现实树」和「蒸发云」那几章
+D2|18|买|书|Meadows|Thinking in Systems|2008||有中译本《系统之美》
+D2|19|买|书|Argyris & Schön|Theory in Practice|1974||核对只用到「信奉的理论 / 使用的理论」那一部分
+D2|20|买|论文|Argyris|Double Loop Learning in Organizations|1977|Harvard Business Review 55(5)||1977-argyris-double-loop-learning
+D2|21|买|书|Argyris & Schön|Organizational Learning|1978||同上的两本书,买一本核对就够
+D2|23|免费
+D2|26|买|论文|Rooney & Vanden Heuvel|Root Cause Analysis for Beginners|2004|Quality Progress 37(7)|2004-rooney-root-cause-analysis-for-beginners
+D2|27|买|标准|ISO|ISO 31000 Risk Management Guidelines|2018|第 2 版|有中文版;PMI 的《PMBOK Guide》同一行也引了,要的话另买|2018-iso-31000
+D2|28|买|标准|AIAG & VDA|FMEA Handbook|2019|第 1 版|汽车行业的;手册里只用它给「答错多严重」定档,不急着买|2019-aiag-vda-fmea-handbook
+D2|30|买|书|Maurya|Running Lean|2012|第 2 版|有中译本《精益创业实战》
+D2|31|可能免费|书|Dumas 等|Fundamentals of Business Process Management|2018|第 2 版|SpringerLink 上这一版好像是开放获取
+D2|32|可能免费|书|van der Aalst|Process Mining: Data Science in Action|2016|第 2 版|作者网站上有第 1 版全文
+D2|33|买|书|Rother & Shook|Learning to See|1999||同一行还引了大野耐一《Toyota Production System》(1988)
+D2|37|买|论文|Rasmussen|The Role of Hierarchical Knowledge Representation in Decisionmaking and System Management|1985|IEEE Trans. SMC 15(3)|1985-rasmussen-hierarchical-knowledge-representation
+D2|39|同上|D1|02
+D2|41|买|书|Spetzler, Winter & Meyer|Decision Quality|2016|||
+D2|42|买|书|Kaner 等|Facilitator's Guide to Participatory Decision-Making|2014|第 3 版||2014-kaner-facilitators-guide-participatory-decision-making
+D2|43|买|书|Flyvbjerg & Gardner|How Big Things Get Done|2023||有中译本《怎样做成大事》
+D2|45|买|书|Tetlock & Gardner|Superforecasting|2015||有中译本《超预测》
+D2|46|买|书|Ackoff|The Art of Problem Solving|1978|||
+#
+# D3 隐性知识与知识获取
+D3|01|买|书|Polanyi|The Tacit Dimension|1966||2009 年芝加哥大学出版社重版;很薄
+D3|02|买|书|Ryle|The Concept of Mind|1949||只用第 2 章「 Knowing How and Knowing That」
+D3|05|买|书|Leonard & Swap|Deep Smarts|2005|||
+D3|09|买|论文|Tsoukas|Do We Really Understand Tacit Knowledge?|2003|书章,载 Blackwell Handbook of Organizational Learning and Knowledge Management||
+D3|10|买|论文|Eraut|Non-formal learning and tacit knowledge in professional work|2000|British Journal of Educational Psychology 70(1)||
+D3|11|免费
+D3|12|买|论文|Ericsson, Krampe & Tesch-Römer|The role of deliberate practice in the acquisition of expert performance|1993|Psychological Review 100(3)|1993-ericsson-the-role-of-deliberate-practice
+D3|13|买|书|Ericsson & Simon|Protocol Analysis: Verbal Reports as Data|1993|修订版,初版 1984|MIT Press
+D3|14|买|论文|Nisbett & Wilson|Telling more than we can know: Verbal reports on mental processes|1977|Psychological Review 84(3)|1977-nisbett-wilson-telling-more-than-we-can-know
+D3|15|买|论文|Johansson, Hall, Sikström & Olsson|Failure to detect mismatches between intention and outcome in a simple decision task|2005|Science 310(5745)|2005-johansson-failure-to-detect-mismatches
+D3|16|免费
+D3|19|买|论文|Klein, Calderwood & MacGregor|Critical decision method for eliciting knowledge|1989|IEEE Trans. Systems, Man, and Cybernetics 19(3)|1989-klein-critical-decision-method
+D3|19|买|书|Klein|Sources of Power: How People Make Decisions|1998||手册里「重建一次经过」用的是他的关键决策法,这本书讲得最全|1998-klein-sources-of-power
+D3|20|买|论文|Klein|Performing a Project Premortem|2007|Harvard Business Review 85(9)|只有两页;HBR 网站每月有几篇免费
+D3|21|买|书|Crandall, Klein & Hoffman|Working Minds: A Practitioner's Guide to Cognitive Task Analysis|2006|||
+D3|22|买|论文|Militello & Hutton|Applied Cognitive Task Analysis (ACTA)|1998|Ergonomics 41(11)|1998-militello-hutton-applied-cognitive-task-analysis
+D3|24|买|论文|Rasmussen|Skills, rules, and knowledge|1983|IEEE Trans. SMC 13(3)|1983-rasmussen-skills-rules-and-knowledge
+D3|25|买|论文|Kahneman & Klein|Conditions for intuitive expertise: A failure to disagree|2009|American Psychologist 64(6)||
+D3|26|买|论文|Collins, Brown & Newman|Cognitive apprenticeship: Teaching the crafts of reading, writing, and mathematics|1989|书章,载 Knowing, Learning, and Instruction||1989-collins-cognitive-apprenticeship
+D3|27|买|论文|Connelly, Zweig, Webster & Trougakos|Knowledge hiding in organizations|2012|Journal of Organizational Behavior 33(1)||
+D3|28|买|书|Weick & Sutcliffe|Managing the Unexpected|2015|第 3 版||2015-weick-sutcliffe-managing-the-unexpected
+D3|29|买|书|Hollnagel|Safety-I and Safety-II|2014|||
+D3|30|买|书|Suchman|Plans and Situated Actions|1987||2007 年第 2 版更名 Human-Machine Reconfigurations;同一行还引了 Feldman & Pentland 2003 的论文
+D3|31|买|论文|Ambrosini & Bowman|Tacit knowledge: Some suggestions for operationalization|2001|Journal of Management Studies 38(6)|2001-ambrosini-bowman-tacit-knowledge-operationalization
+D3|33|买|书|Lave & Wenger|Situated Learning: Legitimate Peripheral Participation|1991||有中译本《情景学习:合法的边缘性参与》
+D3|34|买|书|Collins|Tacit and Explicit Knowledge|2010|||
+D3|35|买|书|Collins & Kusch|The Shape of Actions: What Humans and Machines Can Do|1998||1998-collins-kusch-the-shape-of-actions
+D3|37|买|论文|Snowden & Boone|A Leader's Framework for Decision Making|2007|Harvard Business Review 85(11)|欧盟 JRC 出的 Cynefin 普及小册子是免费的
+D3|38|免费
+D3|39|买|论文|Macnamara, Hambrick & Oswald|Deliberate practice and performance in music, games, sports, education, and professions: A meta-analysis|2014|Psychological Science 25(8)|2014-macnamara-deliberate-practice-meta-analysis
+D3|41|免费
+#
+# D4 访谈田野方法与产品发现
+D4|01|买|书|Spradley|The Ethnographic Interview|1979||核对只用到第 4 到 9 章三类问题
+D4|02|买|书|Beyer & Holtzblatt|Contextual Design|1998||核对只用到五种工作模型那几章
+D4|04|买|书|Hall|Just Enough Research|2019|第 2 版|A Book Apart 的电子书,很短
+D4|06|买|书|Bernard|Research Methods in Anthropology|2018|第 6 版||2018-bernard-research-methods-in-anthropology
+D4|08|买|书|Patton|Qualitative Research and Evaluation Methods|2002|第 3 版|核对只用到第 5、9 章;已有第 4 版
+D4|09|同上|D4|08
+D4|10|同上|D1|39
+D4|13|暂时用不上
+D4|14|可能免费|书|Ulwick|Jobs to be Done: Theory to Practice|2016||作者网站 anthonyulwick.com 上好像有免费全文
+D4|15|买|书|Christensen, Hall, Dillon & Duncan|Competing Against Luck|2016||有中译本《与运气竞争》
+D4|16|免费
+D4|18|买|书|Chambers|Whose Reality Counts? Putting the First Last|1997|||1997-chambers-whose-reality-counts
+D4|19|买|论文|Bradburn, Rips & Shevell|Answering autobiographical questions: The impact of memory and inference on surveys|1987|Science 236(4798)|1987-bradburn-answering-autobiographical-questions
+D4|20|买|论文|Loftus & Marberger|Since the eruption of Mt. St. Helens, has anyone beaten you up?|1983|Memory and Cognition 11(2)|1983-loftus-marberger-improving-the-recall-of-childhood-events
+D4|21|买|论文|Kahneman, Krueger, Schkade, Schwarz & Stone|A survey method for characterizing daily life experience|2004|Science 306(5702)||2004-kahneman-a-survey-method-for-characterizing-daily-life
+D4|22|免费
+D4|26|买|书|费孝通|乡土中国|1948||很便宜,随便哪个版本都行|1948-费孝通-乡土中国
+D4|30|买|论文|Shiffman, Stone & Hufford|Ecological Momentary Assessment|2008|Annual Review of Clinical Psychology 4||
+D4|31|免费
+D4|32|买|书|Ries|The Lean Startup|2011||有中译本《精益创业》
+D4|33|买|书|Torres|Continuous Discovery Habits|2021||作者自出版
+D4|34|买|书|Emerson, Fretz & Shaw|Writing Ethnographic Fieldnotes|2011|第 2 版,初版 1995||
+D4|36|买|书|Moesta & Engle|Demand-Side Sales 101|2020|||
+D4|37|买|论文|Nielsen & Landauer|A mathematical model of the finding of usability problems|1993|INTERCHI '93||
+D4|38|仓库里有
+#
+# D5 提问与对话
+D5|01|买|论文|Schuman & Presser|The open and closed question|1979|American Sociological Review 44(5)|两人的书《Questions and Answers in Attitude Surveys》(1981)同一行也引了
+D5|02|买|书|Bradburn, Sudman & Wansink|Asking Questions|2004|修订版||2004-bradburn-sudman-wansink-asking-questions
+D5|03|买|书|Tourangeau, Rips & Rasinski|The Psychology of Survey Response|2000|||
+D5|05|免费
+D5|06|免费
+D5|07|买|论文|Rugg|Experiments in Wording Questions: II|1941|Public Opinion Quarterly 5(1)||
+D5|08|可能免费|论文|Loftus & Palmer|Reconstruction of automobile destruction|1974|Journal of Verbal Learning and Verbal Behavior 13(5)|作者所在学校的网站上有全文
+D5|09|买|论文|Loftus|Leading questions and the eyewitness report|1975|Cognitive Psychology 7(4)|同一行还引了《Eyewitness Testimony》(1979)
+D5|10|买|论文|Orne|On the social psychology of the psychological experiment|1962|American Psychologist 17(11)||1962-orne-on-the-social-psychology-of-the-psychological-experiment
+D5|11|买|论文|Rosenthal & Rubin|Interpersonal expectancy effects: The first 345 studies|1978|Behavioral and Brain Sciences 1(3)||
+D5|12|买|论文|Tversky & Kahneman|Judgment under Uncertainty: Heuristics and Biases|1974|Science 185(4157)||
+D5|13|买|论文|Jørgensen & Sjøberg|The impact of customer expectation on software development effort estimates|2004|International Journal of Project Management 22(4)|「客户先报一个数会把估算带偏」那一条靠它|2004-jorgensen-sjoberg-customer-expectation-effort-estimates
+D5|15|买|论文|Bradburn & Miles|Vague Quantifiers|1979|Public Opinion Quarterly 43(1)|同一行还引了 Blair & Burton 1987 的论文
+D5|16|买|论文|Schober & Conrad|Does conversational interviewing reduce survey measurement error?|1997|Public Opinion Quarterly 61(4)||1997-schober-conrad-does-conversational-interviewing-reduce-error
+D5|18|买|书|de Shazer|Keys to Solution in Brief Therapy|1985||同一行还引了 Berg & Miller《Working with the Problem Drinker》(1992)
+D5|19|买|书|de Jong & Berg|Interviewing for Solutions|2013|第 4 版||2013-de-jong-berg-interviewing-for-solutions
+D5|20|买|书|Sullivan & Rees|Clean Language|2008||同一行还引了 Lawley & Tomkins《Metaphors in Mind》(2000)
+D5|23|免费
+D5|24|买|论文|Cooperrider & Srivastva|Appreciative inquiry in organizational life|1987|书章,Research in Organizational Change and Development 1||
+D5|26|买|书|Fisher, Ury & Patton|Getting to Yes|2011|第 3 版|有中译本《谈判力》
+D5|27|同上|D2|42
+D5|33|可能免费|论文|Grice|Logic and Conversation|1975|书章,Syntax and Semantics 3|MIT 的网站上有全文
+D5|34|买|书|Brinkmann & Kvale|InterViews|2015|第 3 版||2015-brinkmann-kvale-interviews
+D5|38|免费
+#
+# D6 沟通、决策辅助与人机信任
+D6|01|可能免费|论文|Schillinger 等|Closing the loop|2003|Archives of Internal Medicine 163(1)|JAMA 系列的杂志,老文章可能免费|2003-schillinger-closing-the-loop-teach-back
+D6|02|免费
+D6|04|免费
+D6|05|可能免费|论文|Leonard, Graham & Bonacum|The human factor|2004|Quality and Safety Health Care 13(Suppl 1)|BMJ 的杂志,这一篇应该是免费的
+D6|06|可能免费|论文|Elwyn 等|Shared decision making: A model for clinical practice|2012|Journal of General Internal Medicine 27(10)|PubMed Central 上可能有
+D6|07|可能免费|论文|Elwyn 等|A three-talk model for shared decision making|2017|BMJ 359||2017-elwyn-a-three-talk-model-for-shared-decision-making
+D6|09|免费
+D6|10|买|论文|O'Connor|Validation of a decisional conflict scale|1995|Medical Decision Making 15(1)||
+D6|11|买|书|Thaler & Sunstein|Nudge|2021|Final Edition|有中译本《助推》;ISBN 9780300262285
+D6|12|买|论文|Johnson & Goldstein|Do defaults save lives?|2003|Science 302(5649)||
+D6|13|买|论文|Gigerenzer 等|Helping Doctors and Patients Make Sense of Health Statistics|2007|Psychological Science in the Public Interest 8(2)|2007-gigerenzer-helping-doctors-and-patients-make-sense
+D6|14|买|书|Gigerenzer|Risk Savvy|2014|||
+D6|15|买|书|Gigerenzer|How to Stay Smart in a Smart World|2022||ISBN 9780262046954
+D6|16|买|标准|ISO|ISO 24495-1 Plain Language|2023|第 1 版||2023-iso-24495-1
+D6|17|免费
+D6|18|免费
+D6|20|买|书|Heath & Heath|Made to Stick|2007||有中译本《让创意更有黏性》
+D6|21|买|书|Pinker|The Sense of Style|2014||有中译本《写作风格的意识》
+D6|22|买|论文|Keysar, Lin & Barr|Limits on theory of mind use in adults|2003|Cognition 89(1)||
+D6|23|买|论文|Hinds|The curse of expertise|1999|Journal of Experimental Psychology: Applied 5(2)||
+D6|24|买|论文|Camerer, Loewenstein & Weber|The curse of knowledge in economic settings: An experimental analysis|1989|Journal of Political Economy 97(5)||
+D6|25|免费
+D6|26|买|论文|Lipton|Contrastive explanation|1990|Royal Institute of Philosophy Supplement 27||
+D6|27|买|论文|Lee & See|Trust in automation: Designing for appropriate reliance|2004|Human Factors 46(1)||
+D6|28|买|论文|Hoff & Bashir|Trust in automation: Integrating empirical evidence on factors that influence calibration|2015|Human Factors 57(3)|2015-hoff-bashir-trust-in-automation-integrating-evidence
+D6|29|买|论文|Parasuraman & Riley|Humans and automation: Use, misuse, disuse, abuse|1997|Human Factors 39(2)||
+D6|30|买|论文|Dietvorst, Simmons & Massey|Algorithm aversion: People erroneously avoid algorithms after seeing them err|2015|Journal of Experimental Psychology: General 144(1)||2015-dietvorst-algorithm-aversion
+D6|31|买|论文|Dietvorst, Simmons & Massey|Overcoming algorithm aversion|2018|Management Science 64(3)||
+D6|32|买|论文|Logg, Minson & Moore|Algorithm appreciation: People prefer algorithmic to human judgment|2019|Organizational Behavior and Human Decision Processes 151||2019-logg-algorithm-appreciation
+D6|33|免费
+D6|36|免费
+D6|38|买|书|黄光国|人情与面子:中国人的权力游戏|2010||中国人民大学出版社|2010-黄光国-人情与面子
+D6|39|免费
+D6|40|免费
+D6|41|免费
+D6|42|免费
+D6|43|免费
+D6|44|免费
+D6|47|仓库里有
+#
+# D7 决策、度量与验证
+D7|01|买|论文|Howard|Information value theory|1966|IEEE Trans. Systems Science and Cybernetics 2(1)||1966-howard-information-value-theory
+D7|04|买|书|Hubbard|How to Measure Anything|2014|第 3 版|有中译本《数据化决策》
+D7|05|同上|D7|04
+D7|06|买|论文|Lichtenstein, Fischhoff & Phillips|Calibration of probabilities: The state of the art to 1980|1982|书章,Judgment under Uncertainty||1982-lichtenstein-calibration-of-probabilities
+D7|07|买|书|Matheson & Matheson|The Smart Organization|1998|||
+D7|08|免费
+D7|09|买|论文|Seung, Opper & Sompolinsky|Query by committee|1992|COLT '92||
+D7|11|免费
+D7|12|免费
+D7|13|同上|D2|30
+D7|14|买|书|Savoia|The Right It|2019||两本都是「先做最便宜的验证」,买一本核对就够
+D7|14|买|书|Bland & Osterwalder|Testing Business Ideas|2019||有中译本
+D7|15|买|书|Croll & Yoskovitz|Lean Analytics|2013||有中译本《精益数据分析》
+D7|16|同上|D4|33
+D7|17|买|论文|McGrath & MacMillan|Discovery-driven planning|1995|Harvard Business Review 73(4)||
+D7|18|同上|D7|17
+D7|19|同上|D7|17
+D7|20|可能免费|论文|Sarasvathy|Causation and effectuation|2001|Academy of Management Review 26(2)|effectuation.org 上有全文
+D7|22|买|论文|Kahneman & Tversky|Intuitive prediction: Biases and corrective procedures|1979|书章,TIMS Studies in the Management Sciences 12||
+D7|23|买|论文|Flyvbjerg|Curbing optimism bias and strategic misrepresentation in planning|2008|European Planning Studies 16(1)|2008-flyvbjerg-curbing-optimism-bias-reference-class-forecasting
+D7|24|买|论文|Flyvbjerg|Top ten behavioral biases in project management|2021|Project Management Journal 52(6)||
+D7|25|同上|D2|43
+D7|26|同上|D3|37
+D7|27|同上|D3|37
+D7|28|买|论文|Strathern|Improving ratings: Audit in the British University system|1997|European Review 5(3)|「指标一旦成了目标就不再是好指标」的出处之一
+D7|29|买|书|Austin|Measuring and Managing Performance in Organizations|1996||Dorset House|1996-austin-measuring-and-managing-performance
+D7|30|买|论文|Chamberlin|The method of multiple working hypotheses|1890|Science 15(366)|同一行还引了 Platt 1964《Strong Inference》
+D7|31|买|论文|Wason|On the failure to eliminate hypotheses in a conceptual task|1960|Quarterly Journal of Experimental Psychology 12(3)|同一行还引了 Nickerson 1998 的论文
+D7|32|买|论文|Mitchell, Agle & Wood|Toward a theory of stakeholder identification and salience|1997|Academy of Management Review 22(4)||1997-mitchell-stakeholder-identification-and-salience
+D7|33|买|书|Freeman|Strategic Management: A Stakeholder Approach|1984||2010 年 Cambridge UP 重刊|1984-freeman-strategic-management-stakeholder-approach
+D7|35|免费
+D7|36|买|书|Duke|Thinking in Bets|2018||有中译本《对赌》
+D7|37|买|论文|Luehrman|Strategy as a portfolio of real options|1998|Harvard Business Review 76(5)||
+D7|38|买|书|Doerr|Measure What Matters|2018||有中译本《这就是 OKR》
+D7|38|买|书|Kaplan & Norton|The Balanced Scorecard|1996||和上一本同一行;买一本核对就够
+D7|39|买|书|Keeney|Value-Focused Thinking|1992|||
+D7|41|同上|D3|20
+D7|42|买|书|Kahneman, Sibony & Sunstein|Noise: A Flaw in Human Judgment|2021||有中译本《噪声》
+D7|43|买|书|Pearl & Mackenzie|The Book of Why|2018||有中译本《为什么》
+#
+# D8 AI 能力、人机分工与落地
+D8|01|买|书|Agrawal, Gans & Goldfarb|Prediction Machines|2022|更新扩充版,初版 2018|有中译本《预测机器》
+D8|02|同上|D8|01
+D8|03|买|书|Agrawal, Gans & Goldfarb|Power and Prediction|2022||同一组作者的续作,有中译本
+D8|04|同上|D8|03
+D8|05|免费
+D8|06|免费
+D8|10|买|论文|Davenport & Ronanki|Artificial Intelligence for the Real World|2018|Harvard Business Review 96(1)||
+D8|09|同上|D8|10
+D8|11|买|论文|Wilson & Daugherty|Collaborative Intelligence: Humans and AI Are Joining Forces|2018|Harvard Business Review 96(4)||
+D8|12|同上|D8|11
+D8|13|买|论文|Davenport & Kirby|Just How Smart Are Smart Machines?|2016|MIT Sloan Management Review 57(3)||
+D8|14|买|论文|Raisch & Krakowski|Artificial Intelligence and Management: The Automation–Augmentation Paradox|2021|Academy of Management Review 46(1)||2021-raisch-krakowski-automation-augmentation-paradox
+D8|15|同上|D8|14
+D8|16|买|论文|Parasuraman, Sheridan & Wickens|A Model for Types and Levels of Human Interaction with Automation|2000|IEEE Trans. SMC Part A 30(3)|「四个环节定档」靠它|2000-parasuraman-types-and-levels-of-automation
+D8|17|同上|D8|16
+D8|18|买|论文|Endsley & Kaber|Level of automation effects on performance, situation awareness and workload in a dynamic control task|1999|Human Factors 41(2)||1999-endsley-kaber-level-of-automation-effects
+D8|19|买|论文|Endsley|From Here to Autonomy: Lessons Learned From Human–Automation Research|2017|Human Factors 59(1)||2017-endsley-from-here-to-autonomy
+D8|20|同上|D8|19
+D8|21|买|论文|Bainbridge|Ironies of automation|1983|Automatica 19(6)||
+D8|22|同上|D8|21
+D8|23|买|论文|Endsley & Kiris|The out-of-the-loop performance problem and level of control in automation|1995|Human Factors 37(2)||
+D8|24|同上|D8|23
+D8|25|免费
+D8|27|免费
+D8|28|免费
+D8|29|免费
+D8|30|免费
+D8|31|免费
+D8|32|免费
+D8|33|免费
+D8|37|买|书|Huyen|AI Engineering: Building Applications with Foundation Models|2025||ISBN 9781098166298
+D8|39|买|书|Munro|Human-in-the-Loop Machine Learning|2021|||
+D8|40|免费
+D8|43|免费
+D8|44|免费
+D8|45|免费
+D8|46|免费
+D8|48|免费
+D8|49|免费
+D8|50|买|书|Rogers|Diffusion of Innovations|2003|第 5 版|ISBN 9780743222099
+D8|51|同上|D8|50
+D8|52|买|书|Moore|Crossing the Chasm|2014|第 3 版|有中译本《跨越鸿沟》
+D8|53|同上|D8|52
+D8|54|买|论文|Davis|Perceived Usefulness, Perceived Ease of Use, and User Acceptance of Information Technology|1989|MIS Quarterly 13(3)||1989-davis-perceived-usefulness-ease-of-use-acceptance
+D8|55|同上|D8|54
+D8|56|可能免费|论文|Venkatesh 等|User Acceptance of Information Technology: Toward a Unified View|2003|MIS Quarterly 27(3)|作者的大学主页上有全文
+D8|57|同上|D8|56
+D8|58|买|书|Kotter|Leading Change|1996||有中译本《领导变革》
+D8|59|买|书|Heath & Heath|Switch: How to Change Things When Change Is Hard|2010||有中译本《瞬变》|2010-heath-switch
+D8|60|可能免费|论文|Edmondson|Psychological Safety and Learning Behavior in Work Teams|1999|Administrative Science Quarterly 44(2)|作者在哈佛商学院的页面上有全文
+D8|61|同上|D8|60
+D8|62|买|书|Edmondson|The Fearless Organization|2018||有中译本《无畏的组织》
+D8|63|免费
+D8|64|免费
+D8|74|免费
+D8|70|可能免费|论文|Brynjolfsson, Rock & Syverson|The Productivity J-Curve|2021|American Economic Journal: Macroeconomics 13(1)|NBER 的工作论文版免费
+D8|71|同上|D8|70
+D8|73|免费
+D8|75|免费
+D8|80|可能免费|论文|Autor, Levy & Murnane|The Skill Content of Recent Technological Change|2003|Quarterly Journal of Economics 118(4)|NBER 的工作论文版免费
+D8|81|同上|D8|80
+D8|83|免费
+D8|89|免费
+D8|91|免费
+D8|92|免费
+#
+# D9 上下文工程、治理与安全、知识建模
+D9|01|免费
+D9|02|免费
+D9|08|免费
+D9|09|免费
+D9|10|免费
+D9|13|免费
+D9|15|同上|D1|36
+D9|17|买|书|Wlaschin|Domain Modeling Made Functional|2018||Pragmatic Bookshelf
+D9|19|仓库里有
+D9|20|仓库里有
+D9|24|免费
+D9|28|免费
+D9|30|免费
+D9|47|免费
+D9|56|免费
+D9|26|买|标准|ISO, IEC|ISO/IEC 22989 Artificial Intelligence: Concepts and Terminology|2022|第 1 版||2022-iso-iec-22989
+D9|34|免费
+D9|35|免费
+D9|36|免费
+D9|37|免费
+D9|38|免费
+D9|39|免费
+D9|40|免费
+D9|41|免费
+D9|42|免费
+D9|53|买|标准|ISO, IEC|ISO/IEC 42005 Artificial Intelligence System Impact Assessment|2025|第 1 版||2025-iso-iec-42005
+D9|54|买|标准|ISO, IEC|ISO/IEC 38507 Governance Implications of the Use of Artificial Intelligence by Organizations|2022|第 1 版||2022-iso-iec-38507
