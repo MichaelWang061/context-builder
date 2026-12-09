@@ -116,7 +116,7 @@ def check_handbooks(ids):
     used = set()
     for f in sorted(REFS.glob("*.md")):
         text = f.read_text(encoding="utf-8")
-        if f.name == "sources.md":
+        if f.name in {"sources.md", "feedback-log.md"}:
             continue
         for heading in ("## 什么时候读", "## 操作原语", "## 怎么追问", "## 别这样", "## 出处"):
             if heading not in text:
