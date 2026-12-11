@@ -55,5 +55,4 @@ description: 把负责人脑子里一个模糊的项目,变成一批被定掉的
 ## 7. 文件
 
 项目 `context/` 下:form.md(四个格子)、register.md(未知登记簿)、map.md(版图)、metrics.md(打点)、inbox/(材料留底)。模板在 `templates/`。
-说人话的对照表:`references/talk.md`;追问结构(5 个为什么、JTBD、SPIN、苏格拉底反诘)和现成问句:`references/question-bank.md`、`references/ask.md`;弹窗工具:`references/hosts.md`;反馈记录:`references/feedback-log.md`。
-其余手册(ask.md、start.md、route.md、tacit.md、explore.md、decide.md、context-table.md、narrow.md、ai-boundary.md、risk.md、sources.md)在 `references/` 下备查,用到哪份读哪份。
+五份手册:`references/start.md`(进场与树:两种入口、场景定位三题、树的四层怎么问)、`references/ask.md`(发问:五段问块、题型、给选项的规矩、问句库、追问结构)、`references/context.md`(记:四个格子、登记簿、分流、入账、版图)、`references/talk.md`(说人话和通道)、`references/boundary.md`(边界:拍板、AI 能接哪段、落地风险)。出处:`references/sources.md`;反馈记录:`references/feedback-log.md`。

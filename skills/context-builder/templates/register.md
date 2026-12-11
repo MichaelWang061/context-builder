@@ -1,6 +1,6 @@
 # 未知登记簿 · <项目名>
 
-> 每行一个未知。字段说明见 `references/route.md`。
+> 每行一个未知。字段说明见 `references/context.md`。
 >
 > `type`:`fact` 事实 · `tacit` 隐性现状 · `tradeoff` 价值取舍 · `untested` 没发生过的 · `vague` 说不清的
 >

@@ -69,3 +69,8 @@ Agent Skills 协议(agentskills.io)分三个阶段:
 - 「别这样」统一写成反例:「比如『这个 AI 能做吗』——要拆成读 / 分 / 回 / 定再答」。
 - 英文标签给一次中文:A I 能接 / 必须你来、assume(先按默认办)、probe(小步试)。
 - 每个手册标题用动宾短语:进场、发问、记、说人话、边界。
+
+
+## 执行记录
+
+2026-12-11 已按方案 B 收拢:references/ 从 16 份并为 7 份(start / ask / context / talk / boundary + sources / feedback-log),九份旧手册删除(git 历史里还在)。每条规则只住一份:给选项的规矩只在 ask,摆选项要定什么只在 boundary,入账只在 context,树各层问法只在 start,说人话和通道只在 talk。
